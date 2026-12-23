@@ -463,10 +463,10 @@
   },
   "fex-emu": {
     "repository": "https://github.com/aurora-silicon/fex",
-    "commit": "cf17d0d9a7d3d715ccda54f07b635a4899067d0d",
-    "source_url": "https://codeload.github.com/aurora-silicon/fex/tar.gz/cf17d0d9a7d3d715ccda54f07b635a4899067d0d",
-    "archive_root": "fex-cf17d0d9a7d3d715ccda54f07b635a4899067d0d",
-    "sha256": "f88b3bb3a050c003196fbeb67443cff0cb8ad0b80cb03bab19f2464fc0b8fd2d",
+    "commit": "baefe3d61c4b3d577243d9976c39add538bdf63a",
+    "source_url": "https://codeload.github.com/aurora-silicon/fex/tar.gz/baefe3d61c4b3d577243d9976c39add538bdf63a",
+    "archive_root": "fex-baefe3d61c4b3d577243d9976c39add538bdf63a",
+    "sha256": "b676e30fbf1094132f0acdb5dfdb2f57a8e6f0ea252c73fe891f379a314a55b4",
     "version": "2610",
     "extra_sources": {
       "cpp-optparse": {
@@ -770,7 +770,7 @@
   "aurora-proton": {
     "repository": "https://github.com/GloriousEggroll/proton-ge-custom",
     "commit": "01bfbf67b35418fdd705f2be09e0bfb43eece24b",
-    "fex_commit": "cf17d0d9a7d3d715ccda54f07b635a4899067d0d",
+    "fex_commit": "baefe3d61c4b3d577243d9976c39add538bdf63a",
     "vkd3d_commit": "bfdb811c6d7ccd8c6151f19532654b063a6631f2",
     "steam_native_commit": "048670c2edc9e220a12d503079c1d89843ef4973",
     "source_url": "https://github.com/GloriousEggroll/proton-ge-custom/releases/download/GE-Proton11-9/GE-Proton11-9-aarch64.tar.gz",
@@ -824,10 +824,10 @@
         "sha256": "6d9442ead9ace3b3e4c3389bfef69f93f873305e0705e6cc60978ac895320872"
       },
       "fex-emu": {
-        "commit": "cf17d0d9a7d3d715ccda54f07b635a4899067d0d",
-        "source_url": "https://codeload.github.com/aurora-silicon/fex/tar.gz/cf17d0d9a7d3d715ccda54f07b635a4899067d0d",
-        "archive_file": "fex-emu-cf17d0d9a7d3d715ccda54f07b635a4899067d0d.tar.gz",
-        "sha256": "f88b3bb3a050c003196fbeb67443cff0cb8ad0b80cb03bab19f2464fc0b8fd2d"
+        "commit": "baefe3d61c4b3d577243d9976c39add538bdf63a",
+        "source_url": "https://codeload.github.com/aurora-silicon/fex/tar.gz/baefe3d61c4b3d577243d9976c39add538bdf63a",
+        "archive_file": "fex-emu-baefe3d61c4b3d577243d9976c39add538bdf63a.tar.gz",
+        "sha256": "b676e30fbf1094132f0acdb5dfdb2f57a8e6f0ea252c73fe891f379a314a55b4"
       },
       "cpp-optparse": {
         "commit": "9f94388a339fcbb0bc95c17768eb786c85988f6e",
